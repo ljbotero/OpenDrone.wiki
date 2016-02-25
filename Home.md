@@ -26,7 +26,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Gimbal Motors</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Gimbal Controller</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a href=""></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
 
 <tr><td>Gimbal Vibration Damping Balls</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
@@ -34,7 +34,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Bolts & Nuts</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Silicone Wire</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a href="http://amzn.com/B007DMW3IU"></a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
 
 <tr><td>Bullet Connectors</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
