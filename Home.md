@@ -36,7 +36,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a href="http://amzn.com/B007DMW3IU"></a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
 
-<tr><td>Bullet Connectors</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td></td>US$4<td><a href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
 <tr><td>Telemetry Transmitter</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
