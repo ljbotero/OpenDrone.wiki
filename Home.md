@@ -8,17 +8,17 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
-<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$20</td><td><a target="_blank" href="http://amzn.com/B00EOKWACS">http://amzn.com/B00EOKWACS</a> </td><td><img src="http://ecx.images-amazon.com/images/I/51-M23zn3yL._SL1001_.jpg" /></td></tr>
+<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$20</td><td><a target="_blank" href="http://amzn.com/B00EOKWACS">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/51-M23zn3yL._SL1001_.jpg" /></td></tr>
 
 <tr><td>Motors</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>ESCs</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">Link1</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
+<tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
 
-<tr><td>Battery</td><td>Turnigy nano-tech Ultimate 4450mah 6S2P 90C Lipo Pack</td><td>US$95</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=83410&aff=1407499">Link1</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/83410_High(1).jpg" /></td></tr>
+<tr><td>Battery</td><td>Turnigy nano-tech Ultimate 4450mah 6S2P 90C Lipo Pack</td><td>US$95</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=83410&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/83410_High(1).jpg" /></td></tr>
 
-<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$18</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">Link1</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
+<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$18</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
 <tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
 
