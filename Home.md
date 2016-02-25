@@ -14,11 +14,11 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>ESCs</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Power Distribution Board</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">Link1</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
 
 <tr><td>Battery</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Propellers</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td></td><td><a href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">Link1</a></td>$US18<td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
 <tr><td>Step down voltage converter</td><td></td><td></td><td><a href=""></a></td><td><img src="" /></td></tr>
 
