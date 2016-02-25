@@ -21,9 +21,9 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
 
-<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="">eBay</a></td><td><img src="" /></td></tr>
+<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/NSQAAOSwKIpWD1dN/s-l500.jpg" /></td></tr>
 
-<tr><td>Gimbal Motors</td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft<td>US$12 x 2</td><td></td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
+<tr><td>Gimbal Motors</td><td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft</td><td>US$12 x 2</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
 
 <tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href=""></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
 
