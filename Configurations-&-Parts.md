@@ -1,10 +1,9 @@
-Welcome to the OpenDrone wiki!
-
-
 #Parts
-Here's a list of all parts recommended for building a quadcopter based on the OpenDrone frame:
+Here's a list of all diffrenet configurations and recommended parts for building a quadcopter based on the OpenDrone frame.
 
-##Main Components
+##Configuration 1
+This is a tested and proved configuration that provides abut 15 minutes of flight time. You'll need to do some soldering and need some basic knowledge on electronics to properly assemble all components together.
+
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
