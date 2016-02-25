@@ -16,11 +16,11 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">Link1</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
 
-<tr><td>Battery</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Battery</td><td>Turnigy nano-tech Ultimate 4450mah 6S2P 90C Lipo Pack</td><td>US$95</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=83410&aff=1407499"></a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/83410_High(1).jpg" /></td></tr>
 
-<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td></td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">Link1</a></td>$US18<td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
+<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$18</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">Link1</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
-<tr><td>Step down voltage converter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
 
 <tr><td>Rocker Switch</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
@@ -36,7 +36,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a target="_blank" href="http://amzn.com/B007DMW3IU"></a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
 
-<tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td></td>US$4<td><a target="_blank" href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
+<tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td>US$4</td><td><a target="_blank" href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
 <tr><td>Telemetry Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
