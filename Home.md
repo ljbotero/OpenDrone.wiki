@@ -12,7 +12,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Motors</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>ESCs</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>ESCs</td><td>Hobbyking YEP 40A (2~6S) SBEC Brushless Speed Controller</td><td>$US80</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=37947&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/37947.jpg" /></td></tr>
 
 <tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
 
@@ -48,7 +48,7 @@ Here's a list of all parts recommended for building a quadcopter based on the Op
 
 <tr><td>Cargo Delivery Servo</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Flight Controller</td><td>HKPilot32 Autonomous Vehicle 32Bit Control Set w/ Power Module</td><td>US$120</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=55561&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/55561.jpg" /></td></tr>
 
 <tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
