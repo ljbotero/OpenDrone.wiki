@@ -7,11 +7,11 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
-<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$20</td><td><a target="_blank" href="http://amzn.com/B00EOKWACS">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/51-M23zn3yL._SL1001_.jpg" /></td></tr>
+<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$5 x 4</td><td><a target="_blank" href="http://amzn.com/B00EOKWACS">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/51-M23zn3yL._SL1001_.jpg" /></td></tr>
 
-<tr><td>Motors</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Motors</td><td>RC motor 650KV D4215 21 Outrunner brushless for Multi-rotor Aircraft DYS</td><td>$US25 x 4</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/lfQAAOSwDNdVwX7S/s-l1600.jpg" /></td></tr>
 
-<tr><td>ESCs</td><td>Hobbyking YEP 40A (2~6S) SBEC Brushless Speed Controller</td><td>$US80</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=37947&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/37947.jpg" /></td></tr>
+<tr><td>ESCs</td><td>Hobbyking YEP 40A (2~6S) SBEC Brushless Speed Controller</td><td>$US20 x 4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=37947&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/37947.jpg" /></td></tr>
 
 <tr><td>Power Distribution Board</td><td>Power Distribution Board</td><td>US$4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=23140&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/Distro2.jpg" /></td></tr>
 
@@ -19,11 +19,11 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$18</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
-<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
+<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
 
-<tr><td>Rocker Switch</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="">eBay</a></td><td><img src="" /></td></tr>
 
-<tr><td>Gimbal Motors</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Gimbal Motors</td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft<td>US$12 x 2</td><td></td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
 
 <tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href=""></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
 
