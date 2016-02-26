@@ -4,6 +4,8 @@ Here's a list of all diffrenet configurations and recommended parts for building
 ##Configuration 1
 This is a tested and proved configuration that provides abut 15 minutes of flight time. You'll need to do some soldering and need some basic knowledge on electronics to properly assemble all components together.
 
+
+###Frame
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
@@ -21,10 +23,15 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$10 x 2</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
-<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Mini+3A+DC-DC+Converter">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
+<tr><td>Radio Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Square+On-Off+Press+Button+6+Pins+Rocker+Switches+Toggles+AC+250V+20A">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/NSQAAOSwKIpWD1dN/s-l500.jpg" /></td></tr>
+<tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
+</table>
+
+###Gimbal & FPV
+<table>
+<tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 <tr><td>Gimbal Motors</td><td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft</td><td>US$12 x 2</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=RCTimer+BGM2804+Brushless+Gimbal+Motor+Hollow+Shaft">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
 
 <tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=BGC+3.1+MOS+Large+Current+2-axis+Brushless+Gimbal+Alexmos+V2.3B5">eBay</a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
@@ -33,19 +40,17 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>FPV Camera</td><td>RunCam FULL HD 1080P 120 degree FPV CAMERA</td><td>US$55</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=88675&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/88674(1).jpg" /></td></tr>
 
-<tr><td>Radio Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
 <tr><td>FPV Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
-<tr><td>Cargo Delivery Servo</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
-<tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 </table>
 
-## Other Parts
+### Other Parts
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
+
+<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Mini+3A+DC-DC+Converter">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
+
+<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Square+On-Off+Press+Button+6+Pins+Rocker+Switches+Toggles+AC+250V+20A">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/NSQAAOSwKIpWD1dN/s-l500.jpg" /></td></tr>
 
 <tr><td>Nuts & Bolts</td><td>Steel Lock Nut, Plain Finish, Gray (Pack of 100)</td><td>US$7</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B000NBKLOQ/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000NBKLOQ&linkCode=as2&tag=openproj03-20&linkId=QL6KC6RSIHIHU7ZX">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71xfR1D6ELL._SL1452_.jpg" /></td></tr>
 
@@ -54,6 +59,8 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <tr><td></td><td>100Pcs 304HC Stainless Steel Countersunk Hex Key Bolt Screw M2.5x8mm</td><td>US$9</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00NQ9Y6MU/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00NQ9Y6MU&linkCode=as2&tag=openproj03-20&linkId=5DA4VBRC6K4ZBMZC">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71a1Vwm2bLL._SL1100_.jpg" /></td></tr>
 
 <tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a target="_blank" href="http://amzn.com/B007DMW3IU">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
+
+<tr><td>Heat Shrink Tubing</td><td></td><td>US$6</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B005W42SW2/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B005W42SW2&linkCode=as2&tag=openproj03-20&linkId=3CERXG7JZWBC23V7">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41E7L1O4yPL.jpg" /></td></tr>
 
 <tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td>US$4</td><td><a target="_blank" href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
@@ -66,6 +73,8 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <tr><td>FPV Screen</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>FPV Battery</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+
+<tr><td>Cargo Delivery Servo</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
