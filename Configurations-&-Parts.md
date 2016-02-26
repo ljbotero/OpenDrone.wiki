@@ -70,5 +70,5 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Cargo Delivery Servo</td>J-Deal® 5x Pcs SG90 Micro Servo Motor 9G RC Robot Helicopter Airplane Boat Controls<td></td><td>US$13</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B015H5AVZG/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B015H5AV">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/31pzShTUj%2BL.jpg" /></td></tr>
 
-<tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Micro USB Connector for Smartphone</td><td>Ugreen Micro USB 2.0 OTG Cable On The Go Adapter Male Micro USB to Female USB for Smart Phones</td><td>US$5</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00LN3LQKQ/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00LN3LQKQ&linkCode=as2&tag=openproj03-20&linkId=ACQQAJZH25KII5ZP">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41%2BpKt56hwL.jpg" /></td></tr>
 </table>
