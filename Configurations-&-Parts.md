@@ -9,7 +9,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$5 x 4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B013I4O6HM/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B013I4O6HM&linkCode=as2&tag=openproj03-20&linkId=CKQUOO2FNHLPZS2G">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/61yXwWR%2BblL._SL1024_.jpg" /></td></tr>
 
-<tr><td>Motors</td><td>RC motor 650KV D4215 21 Outrunner brushless for Multi-rotor Aircraft DYS</td><td>$US25 x 4</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/lfQAAOSwDNdVwX7S/s-l1600.jpg" /></td></tr>
+<tr><td>Motors</td><td>RC motor 650KV D4215 21 Outrunner brushless for Multi-rotor Aircraft DYS</td><td>$US25 x 4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B015UZ3X7Q/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B015UZ3X7Q&linkCode=as2&tag=openproj03-20&linkId=NJGKOVZC2Q6JPSAK">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71rBdmgVYKL._SL1200_.jpg" /></td></tr>
 
 <tr><td>ESCs</td><td>Hobbyking YEP 40A (2~6S) SBEC Brushless Speed Controller</td><td>$US20 x 4</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=37947&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/37947.jpg" /></td></tr>
 
@@ -37,11 +37,11 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td></td><td>100Pcs 304HC Stainless Steel Countersunk Hex Key Bolt Screw M2.5x8mm</td><td>US$9</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00NQ9Y6MU/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00NQ9Y6MU&linkCode=as2&tag=openproj03-20&linkId=5DA4VBRC6K4ZBMZC">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71a1Vwm2bLL._SL1100_.jpg" /></td></tr>
 
-<tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a target="_blank" href="http://amzn.com/B007DMW3IU"></a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
+<tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a target="_blank" href="http://amzn.com/B007DMW3IU">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
 
 <tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td>US$4</td><td><a target="_blank" href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
-<tr><td>Telemetry Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Telemetry Transmitter</td><td>Tera Single TTL 3DRobotics 3DR Radio Telemetry Kit 915Mhz Module for APM APM2.5 2.6 Pix</td>US$27<td></td><td><a target="_blank" href="http://www.amazon.com/gp/product/B015DN0KMG/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B015DN0KMG&linkCode=as2&tag=openproj03-20&linkId=63FXSZF3XO3HRMKK">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41FR%2BOuAZQL.jpg" /></td></tr>
 
 <tr><td>GPS</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
