@@ -17,21 +17,21 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Battery</td><td>Turnigy nano-tech Ultimate 4450mah 6S2P 90C Lipo Pack</td><td>US$95</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=83410&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/83410_High(1).jpg" /></td></tr>
 
-<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$18</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
+<tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$10 x 2</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
-<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
+<tr><td>Step down voltage converter</td><td>Mini 3A DC-DC Converter Adjustable Step down Power Supply Module</td><td>US$1</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Mini+3A+DC-DC+Converter">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/xcUAAOSw0HVWCVzf/s-l1600.jpg" /></td></tr>
 
-<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/NSQAAOSwKIpWD1dN/s-l500.jpg" /></td></tr>
+<tr><td>Rocker Switch</td><td>Square On-Off Press Button 6 Pins Rocker Switches Toggles AC 250V 20A</td><td>US$3</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=Square+On-Off+Press+Button+6+Pins+Rocker+Switches+Toggles+AC+250V+20A">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/NSQAAOSwKIpWD1dN/s-l500.jpg" /></td></tr>
 
-<tr><td>Gimbal Motors</td><td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft</td><td>US$12 x 2</td><td><a target="_blank" href="">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
+<tr><td>Gimbal Motors</td><td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft</td><td>US$12 x 2</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=RCTimer+BGM2804+Brushless+Gimbal+Motor+Hollow+Shaft">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
 
-<tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href=""></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
+<tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=BGC+3.1+MOS+Large+Current+2-axis+Brushless+Gimbal+Alexmos+V2.3B5"></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
 
-<tr><td>Gimbal Vibration Damping Balls</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Gimbal Vibration Damping Balls</td><td>Vibration Damping Balls</td><td>US$5</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=40614&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/40614.jpg" /></td></tr>
 
-<tr><td>FPV Camera</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>FPV Camera</td><td>RunCam FULL HD 1080P 120 degree FPV CAMERA</td><td>US$55</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=88675&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/88674(1).jpg" /></td></tr>
 
-<tr><td>Bolts & Nuts</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Nuts & Bolts</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>Silicone Wire</td><td>10 Gauge Silicone Wire 10 feet</td><td>US$15</td><td><a target="_blank" href="http://amzn.com/B007DMW3IU"></a></td><td><img src="http://ecx.images-amazon.com/images/I/41qG%2BiflVFL._SX450_.jpg" /></td></tr>
 
