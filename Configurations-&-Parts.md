@@ -23,7 +23,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Propellers</td><td>1238 12X3.8 Carbon Fiber Propellers</td><td>US$10 x 2</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=25691&aff=1407499">HobbyKing</a></td><td><img src="http://i.ebayimg.com/images/g/vjwAAOSwnDZUB2vi/s-l1600.jpg" /></td></tr>
 
-<tr><td>Remote Control & Receiver</td><td>ARRIS RadioLink AT9 9-Channel 9CH 2.4GHz Transmitter + R9D Receiver (with S.Bus) for RC Airplane Quadcopter Helicopter</td>US$140<td></td><td><a target="_blank" href="http://www.amazon.com/gp/product/B0152VO92G/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B0152VO92G&linkCode=as2&tag=openproj03-20&linkId=2HAAXUGZXMHVML3S">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71xJIXMWXrL._SL1000_.jpg" /></td></tr>
+<tr><td>Remote Control & Receiver</td><td>ARRIS RadioLink AT9 9-Channel 9CH 2.4GHz Transmitter + R9D Receiver (with S.Bus) for RC Airplane Quadcopter Helicopter</td><td>US$140</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B0152VO92G/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B0152VO92G&linkCode=as2&tag=openproj03-20&linkId=2HAAXUGZXMHVML3S">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71xJIXMWXrL._SL1000_.jpg" /></td></tr>
 
 <tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
