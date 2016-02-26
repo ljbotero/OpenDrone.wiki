@@ -7,7 +7,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
-<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$5 x 4</td><td><a target="_blank" href="http://amzn.com/B00EOKWACS">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/51-M23zn3yL._SL1001_.jpg" /></td></tr>
+<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$5 x 4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B013I4O6HM/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B013I4O6HM&linkCode=as2&tag=openproj03-20&linkId=CKQUOO2FNHLPZS2G">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/61yXwWR%2BblL._SL1024_.jpg" /></td></tr>
 
 <tr><td>Motors</td><td>RC motor 650KV D4215 21 Outrunner brushless for Multi-rotor Aircraft DYS</td><td>$US25 x 4</td><td><a target="_blank" href=""></a></td><td><img src="http://i.ebayimg.com/images/g/lfQAAOSwDNdVwX7S/s-l1600.jpg" /></td></tr>
 
@@ -25,7 +25,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Gimbal Motors</td><td>RCTimer BGM2804 Brushless Gimbal Motor Hollow Shaft</td><td>US$12 x 2</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=RCTimer+BGM2804+Brushless+Gimbal+Motor+Hollow+Shaft">eBay</a></td><td><img src="http://i.ebayimg.com/images/g/YFsAAOSw7NNUG5zM/s-l1600.jpg" /></td></tr>
 
-<tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=BGC+3.1+MOS+Large+Current+2-axis+Brushless+Gimbal+Alexmos+V2.3B5"></a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
+<tr><td>Gimbal Controller</td><td>BGC 3.1 MOS Large Current 2-axis Brushless Gimbal Alexmos V2.3B5 Controller</td><td>US$15</td><td><a target="_blank" href="http://www.ebay.com/sch/i.html?_nkw=BGC+3.1+MOS+Large+Current+2-axis+Brushless+Gimbal+Alexmos+V2.3B5">eBay</a></td><td><img src="http://img.banggood.com/thumb/water/upload/2014/01/SKU181352-10.jpg" /></td></tr>
 
 <tr><td>Gimbal Vibration Damping Balls</td><td>Vibration Damping Balls</td><td>US$5</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=40614&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/40614.jpg" /></td></tr>
 
