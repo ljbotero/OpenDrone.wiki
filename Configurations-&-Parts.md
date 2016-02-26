@@ -31,17 +31,13 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>FPV Camera</td><td>RunCam FULL HD 1080P 120 degree FPV CAMERA</td><td>US$55</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=88675&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/88674(1).jpg" /></td></tr>
 
-<tr><td>Telemetry Transmitter</td><td>Tera Single TTL 3DRobotics 3DR Radio Telemetry Kit 915Mhz Module for APM APM2.5 2.6 Pix</td>US$27<td></td><td><a target="_blank" href="http://www.amazon.com/gp/product/B015DN0KMG/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B015DN0KMG&linkCode=as2&tag=openproj03-20&linkId=63FXSZF3XO3HRMKK">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/41FR%2BOuAZQL.jpg" /></td></tr>
-
-<tr><td>GPS</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
 <tr><td>Radio Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>FPV Transmitter</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>Cargo Delivery Servo</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
-<tr><td>Flight Controller</td><td>HKPilot32 Autonomous Vehicle 32Bit Control Set w/ Power Module</td><td>US$120</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=55561&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/55561.jpg" /></td></tr>
+<tr><td>Flight Controller, GPS & Telemetry</td><td>HKPilot32 Autonomous Vehicle 32Bit Control Set w/ Power Module</td><td>US$178</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=80554&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/80554_1_High.jpg" /></td></tr>
 
 <tr><td></td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
