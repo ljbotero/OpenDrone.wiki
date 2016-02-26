@@ -42,6 +42,8 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>FPV Transmitter</td><td>Boscam TS832 32Ch 5.8Ghz 600mw Wireless Audio/Video Transmitter for FPV RC CN143</td><td></td>US$24<td><a target="_blank" href="http://www.amazon.com/gp/product/B00MLS0NOW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00MLS0NOW&linkCode=as2&tag=openproj03-20&linkId=GFB4XXZ6IPOV3XF3">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/51sWaSZy-gL._SL1200_.jpg" /></td></tr>
 
+<tr><td>FPV Screen & Receiver</td><td>FlySight 32 Ch Black Pearl 5.8Ghz 7" Diversity Monitor with Integrated Battery (RC801)</td><td></td>US$199<td><a target="_blank" href="http://www.amazon.com/gp/product/B00KR69WHY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00KR69WHY&linkCode=as2&tag=openproj03-20&linkId=GBM7YRDDG3IJYMGB"></a></td><td><img src="http://ecx.images-amazon.com/images/I/31Lv6ut%2BJaL.jpg" /></td></tr>
+
 </table>
 
 ### Other Parts
@@ -67,12 +69,6 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <tr><td>Battery Charger</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>Remote Control</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
-<tr><td>Telemetry Receiver</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
-<tr><td>FPV Screen</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
-
-<tr><td>FPV Battery</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
 <tr><td>Cargo Delivery Servo</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
