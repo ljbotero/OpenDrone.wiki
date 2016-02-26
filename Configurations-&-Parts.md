@@ -5,7 +5,7 @@ Here's a list of all diffrenet configurations and recommended parts for building
 This is a tested and proved configuration that provides abut 15 minutes of flight time. You'll need to do some soldering and need some basic knowledge on electronics to properly assemble all components together.
 
 
-###Frame
+###Frame & Avionics
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
@@ -66,7 +66,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td>US$4</td><td><a target="_blank" href=""></a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
-<tr><td>Battery Charger</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
+<tr><td>Battery Charger</td><td>Turnigy Accucel-6 50W 6A Balancer Charger LiPo LiFe NiMh NiCd JST-XH</td>US$42<td></td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00NUH5DU2/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00NUH5DU2&linkCode=as2&tag=openproj03-20&linkId=IM4VMLMHZMQXMVLP">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/81lIC7f9YmL._SL1230_.jpg" /></td></tr>
 
 <tr><td>Remote Control</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
