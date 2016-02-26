@@ -7,7 +7,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 <table>
 <tr><th>Component</th><th>Description</th><th>Approx. Cost</th><th>Links</th><th>Picture</th></tr>
 
-<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$5 x 4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B013I4O6HM/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B013I4O6HM&linkCode=as2&tag=openproj03-20&linkId=CKQUOO2FNHLPZS2G">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/61yXwWR%2BblL._SL1024_.jpg" /></td></tr>
+<tr><td>Arms</td><td>DJI F450 F550 Flame Wheel Frame Arms</td><td>US$17</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B013I4O6HM/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B013I4O6HM&linkCode=as2&tag=openproj03-20&linkId=CKQUOO2FNHLPZS2G">Amazon</a> </td><td><img src="http://ecx.images-amazon.com/images/I/61yXwWR%2BblL._SL1024_.jpg" /></td></tr>
 
 <tr><td>Motors</td><td>RC motor 650KV D4215 21 Outrunner brushless for Multi-rotor Aircraft DYS</td><td>$US25 x 4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B015UZ3X7Q/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B015UZ3X7Q&linkCode=as2&tag=openproj03-20&linkId=NJGKOVZC2Q6JPSAK">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/71rBdmgVYKL._SL1200_.jpg" /></td></tr>
 
