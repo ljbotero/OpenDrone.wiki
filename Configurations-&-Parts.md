@@ -40,9 +40,9 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>FPV Camera</td><td>RunCam FULL HD 1080P 120 degree FPV CAMERA</td><td>US$55</td><td><a target="_blank" href="http://www.hobbyking.com/hobbyking/store/uh_viewitem.asp?idproduct=88675&aff=1407499">HobbyKing</a></td><td><img src="http://www.hobbyking.com/hobbyking/store/catalog/88674(1).jpg" /></td></tr>
 
-<tr><td>FPV Transmitter</td><td>Boscam TS832 32Ch 5.8Ghz 600mw Wireless Audio/Video Transmitter for FPV RC CN143</td><td></td>US$24<td><a target="_blank" href="http://www.amazon.com/gp/product/B00MLS0NOW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00MLS0NOW&linkCode=as2&tag=openproj03-20&linkId=GFB4XXZ6IPOV3XF3">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/51sWaSZy-gL._SL1200_.jpg" /></td></tr>
+<tr><td>FPV Transmitter</td><td>Boscam TS832 32Ch 5.8Ghz 600mw Wireless Audio/Video Transmitter for FPV RC CN143</td><td>US$24</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00MLS0NOW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00MLS0NOW&linkCode=as2&tag=openproj03-20&linkId=GFB4XXZ6IPOV3XF3">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/51sWaSZy-gL._SL1200_.jpg" /></td></tr>
 
-<tr><td>FPV Screen & Receiver</td><td>FlySight 32 Ch Black Pearl 5.8Ghz 7" Diversity Monitor with Integrated Battery (RC801)</td><td></td>US$199<td><a target="_blank" href="http://www.amazon.com/gp/product/B00KR69WHY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00KR69WHY&linkCode=as2&tag=openproj03-20&linkId=GBM7YRDDG3IJYMGB">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/31Lv6ut%2BJaL.jpg" /></td></tr>
+<tr><td>FPV Screen & Receiver</td><td>FlySight 32 Ch Black Pearl 5.8Ghz 7" Diversity Monitor with Integrated Battery (RC801)</td><td>US$199</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00KR69WHY/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00KR69WHY&linkCode=as2&tag=openproj03-20&linkId=GBM7YRDDG3IJYMGB">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/31Lv6ut%2BJaL.jpg" /></td></tr>
 
 </table>
 
@@ -66,7 +66,7 @@ This is a tested and proved configuration that provides abut 15 minutes of fligh
 
 <tr><td>Bullet Connectors</td><td>XT60 High Quality Male & Female Bullet Connectors Plugs For RC LiPo Battery</td><td>US$4</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00G197NHW/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00G197NHW&linkCode=as2&tag=openproj03-20&linkId=PMR6JG36MG4MLQJP">Amazon</a></td><td><img src="http://g02.a.alicdn.com/kf/HTB1K8vxKpXXXXcxXpXXq6xXFXXXO/20pcs-lot-Wholesale-High-Quality-font-b-XT60-b-font-XT-60-XT-60-Plug-Male.jpg" /></td></tr>
 
-<tr><td>Battery Charger</td><td>Turnigy Accucel-6 50W 6A Balancer Charger LiPo LiFe NiMh NiCd JST-XH</td>US$42<td></td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00NUH5DU2/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00NUH5DU2&linkCode=as2&tag=openproj03-20&linkId=IM4VMLMHZMQXMVLP">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/81lIC7f9YmL._SL1230_.jpg" /></td></tr>
+<tr><td>Battery Charger</td><td>Turnigy Accucel-6 50W 6A Balancer Charger LiPo LiFe NiMh NiCd JST-XH</td>US$42<td>US$42</td><td><a target="_blank" href="http://www.amazon.com/gp/product/B00NUH5DU2/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00NUH5DU2&linkCode=as2&tag=openproj03-20&linkId=IM4VMLMHZMQXMVLP">Amazon</a></td><td><img src="http://ecx.images-amazon.com/images/I/81lIC7f9YmL._SL1230_.jpg" /></td></tr>
 
 <tr><td>Remote Control</td><td></td><td></td><td><a target="_blank" href=""></a></td><td><img src="" /></td></tr>
 
